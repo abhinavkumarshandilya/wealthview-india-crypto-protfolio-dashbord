@@ -1,0 +1,17 @@
+[
+  { "symbol": "RELIANCE", "name": "Reliance Industries", "quantity": 50, "avgPrice": 2450.00, "currentPrice": 2850.50, "sector": "Energy", "marketCap": "Large" },
+  { "symbol": "INFY", "name": "Infosys Limited", "quantity": 100, "avgPrice": 1500.00, "currentPrice": 1610.75, "sector": "Technology", "marketCap": "Large" },
+  { "symbol": "HDFCBANK", "name": "HDFC Bank Ltd", "quantity": 150, "avgPrice": 1550.00, "currentPrice": 1520.25, "sector": "Banking", "marketCap": "Large" },
+  { "symbol": "TCS", "name": "Tata Consultancy Services", "quantity": 75, "avgPrice": 3800.00, "currentPrice": 4010.00, "sector": "Technology", "marketCap": "Large" },
+  { "symbol": "ICICIBANK", "name": "ICICI Bank Ltd.", "quantity": 200, "avgPrice": 1050.00, "currentPrice": 1150.50, "sector": "Banking", "marketCap": "Large" },
+  { "symbol": "BHARTIARTL", "name": "Bharti Airtel Ltd.", "quantity": 120, "avgPrice": 1100.00, "currentPrice": 1410.80, "sector": "Telecom", "marketCap": "Large" },
+  { "symbol": "SUNPHARMA", "name": "Sun Pharmaceutical", "quantity": 80, "avgPrice": 1400.00, "currentPrice": 1620.00, "sector": "Healthcare", "marketCap": "Large" },
+  { "symbol": "TATAMOTORS", "name": "Tata Motors Ltd", "quantity": 250, "avgPrice": 850.00, "currentPrice": 985.40, "sector": "Automobile", "marketCap": "Large" },
+  { "symbol": "LT", "name": "Larsen & Toubro", "quantity": 60, "avgPrice": 3500.00, "currentPrice": 3650.00, "sector": "Infrastructure", "marketCap": "Large" },
+  { "symbol": "BAJFINANCE", "name": "Bajaj Finance Ltd", "quantity": 40, "avgPrice": 7000.00, "currentPrice": 7250.00, "sector": "Financial Services", "marketCap": "Large" },
+  { "symbol": "DMART", "name": "Avenue Supermarts Ltd", "quantity": 50, "avgPrice": 4500.00, "currentPrice": 4890.00, "sector": "Retail", "marketCap": "Mid" },
+  { "symbol": "PIDILITIND", "name": "Pidilite Industries", "quantity": 100, "avgPrice": 2800.00, "currentPrice": 3120.60, "sector": "Chemicals", "marketCap": "Mid" },
+  { "symbol": "IEX", "name": "Indian Energy Exchange", "quantity": 500, "avgPrice": 150.00, "currentPrice": 182.20, "sector": "Power", "marketCap": "Small" },
+  { "symbol": "TATAPOWER", "name": "Tata Power", "quantity": 300, "avgPrice": 400.00, "currentPrice": 435.10, "sector": "Power", "marketCap": "Mid" },
+  { "symbol": "ZOMATO", "name": "Zomato Ltd", "quantity": 1000, "avgPrice": 160.00, "currentPrice": 189.50, "sector": "Technology", "marketCap": "Mid" }
+]

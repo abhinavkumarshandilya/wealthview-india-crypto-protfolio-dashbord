@@ -1,0 +1,16 @@
+{
+  "timeline": [
+    { "date": "2024-01-01", "portfolio": 1000000, "nifty50": 21741, "gold": 63240 },
+    { "date": "2024-02-01", "portfolio": 1025000, "nifty50": 21982, "gold": 62530 },
+    { "date": "2024-03-01", "portfolio": 1080000, "nifty50": 22326, "gold": 66570 },
+    { "date": "2024-04-01", "portfolio": 1110000, "nifty50": 22648, "gold": 71050 },
+    { "date": "2024-05-01", "portfolio": 1150000, "nifty50": 22530, "gold": 71920 },
+    { "date": "2024-06-01", "portfolio": 1190000, "nifty50": 23290, "gold": 71670 },
+    { "date": "2024-07-01", "portfolio": 1245000, "nifty50": 24151, "gold": 73210 }
+  ],
+  "returns": {
+    "portfolio": { "1month": 4.62, "3months": 10.63, "1year": 28.5 },
+    "nifty50": { "1month": 3.70, "3months": 8.04, "1year": 21.2 },
+    "gold": { "1month": 2.14, "3months": 4.67, "1year": 18.9 }
+  }
+}
